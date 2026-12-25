@@ -7,9 +7,9 @@
 ## 1. Quick Project Elevator Pitches
 
 ### A. 2-Minute Project Introduction (Recruiter / Hiring Manager Version)
-> *"Hi, I'm Lavansh Jindal, a Computer Science Engineering undergraduate at Bennett University with a CGPA of 8.37 and Dean's List honors. I built this personal portfolio website to demonstrate my technical capabilities across data analytics, database architecture, and full-stack software development.
+> *"Hi, I'm Lavansh Jindal, a Computer Science Engineering undergraduate at Bennett University with a CGPA of 8.37 and the Dean's List Award (awarded November 2024 for Academic Year 2023). I built this personal portfolio website to demonstrate my technical capabilities across data analytics, database architecture, and full-stack software development.
 >
-> Rather than relying on generic templates, I built the entire application from scratch using React 19, TypeScript, Vite 8, and Tailwind CSS v4. It features my verified LinkedIn profile photo, a direct resume download, 24+ verified professional certifications—including an **Elite distinction in Business Intelligence & Analytics from IIT Madras (83% score, 25/25 on assignments)**—and three production-grade project case studies:
+> Rather than relying on generic templates, I built the entire application from scratch using React 19, TypeScript, Vite 8, and Tailwind CSS v4. It features my verified LinkedIn profile photo, a direct resume download, 25 verified professional certifications—including an **Elite distinction in Business Intelligence & Analytics from IIT Madras (83% score, 25/25 on assignments)**—and three production-grade project case studies:
 > 1. **Enterprise SQL Data Warehouse & ETL Pipeline**: Medallion Architecture (Bronze ➔ Silver ➔ Gold) with Kimball Star Schema views, stored procedures, and automated QA on Microsoft SQL Server.
 > 2. **RoleReady AI**: Full-stack GenAI interview prep platform featuring React, Node.js, Express, MongoDB, Google GenAI, and headless Puppeteer PDF export.
 > 3. **Customer Shopping Behavior Analysis**: End-to-end data analytics and business intelligence pipeline utilizing Python, Pandas, MySQL, and Power BI.

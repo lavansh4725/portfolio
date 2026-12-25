@@ -88,10 +88,10 @@ export const About: React.FC = () => {
                   <Award className="w-4 h-4 text-purple-500 mt-0.5 shrink-0" />
                   <div className="text-xs">
                     <span className="font-semibold text-zinc-900 dark:text-zinc-200">
-                      Dean's List Honoree (2023)
+                      Dean's List Award (Nov 2024)
                     </span>
                     <p className="text-zinc-600 dark:text-zinc-400 mt-0.5">
-                      Formally awarded for maintaining high academic standing and academic excellence.
+                      Awarded in November 2024 for academic excellence during Academic Year 2023.
                     </p>
                   </div>
                 </div>

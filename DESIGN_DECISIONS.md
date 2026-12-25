@@ -50,7 +50,7 @@ We selected two high-legibility Google fonts:
 
 The layout follows a progressive disclosure pattern:
 1. **Hero**: Captures immediate recruiter attention with real profile photo, animated dual roles ("Software Developer | Data Analyst"), and immediate call to action (Projects, Resume, Connect).
-2. **About & Stats**: Quickly communicates university standing (Bennett University, 8.37 CGPA, Dean's List) and foundational philosophy.
+2. **About & Stats**: Quickly communicates university standing (Bennett University, 8.37 CGPA, Dean's List Award — Nov 2024, AY 2023) and foundational philosophy.
 3. **Skills**: Organizes technical toolsets into distinct functional domains, rejecting meaningless percentage bars in favor of clear technology badges.
 4. **Featured Projects**: The centerpiece of the site. Two deep, thorough case studies rather than a long list of shallow placeholders.
 5. **Education & Certifications**: Chronological academic credentials and accredited course certificates from UC San Diego, Google, and UMich.

@@ -91,11 +91,11 @@ export const Education: React.FC = () => {
 
               {achievementsData.map((ach, idx) => (
                 <div key={idx} className="space-y-3 pt-2">
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between gap-2">
                     <span className="font-bold text-base text-zinc-900 dark:text-white">
                       {ach.title}
                     </span>
-                    <span className="text-xs px-2 py-0.5 rounded bg-purple-100 dark:bg-purple-950/50 text-purple-700 dark:text-purple-300 font-semibold border border-purple-200 dark:border-purple-800/40">
+                    <span className="shrink-0 whitespace-nowrap text-xs px-2 py-0.5 rounded bg-purple-100 dark:bg-purple-950/50 text-purple-700 dark:text-purple-300 font-semibold border border-purple-200 dark:border-purple-800/40">
                       {ach.year}
                     </span>
                   </div>

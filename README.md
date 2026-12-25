@@ -14,7 +14,7 @@
 
 ## 🌟 Overview
 
-This portfolio website presents my (**Lavansh Jindal**) technical profile, academic credentials at Bennett University (CGPA 8.37, Dean's List), 24+ verified professional certifications (including Elite distinction from IIT Madras), and production-grade engineering projects. It is 100% free, requiring zero paid APIs, zero subscriptions, and zero paid hosting tiers.
+This portfolio website presents my (**Lavansh Jindal**) technical profile, academic credentials at Bennett University (CGPA 8.37, Dean's List Award — Nov 2024, AY 2023), 25 verified professional certifications (including Elite distinction from IIT Madras), and production-grade engineering projects. It is 100% free, requiring zero paid APIs, zero subscriptions, and zero paid hosting tiers.
 
 ### Target Roles
 - **Data Analyst / Business Intelligence Analyst**
@@ -34,9 +34,9 @@ This portfolio website presents my (**Lavansh Jindal**) technical profile, acade
   3. **Customer Shopping Behavior Analysis**: End-to-end consumer intelligence and BI analytics pipeline utilizing Python, Pandas, NumPy, MySQL, and Power BI.
 - **Interactive Deep-Dive Case Study Modals**: Built using modern web standards (native `<dialog>` elements with backdrop blur, keyboard dismissal, and body scroll containment).
 - **Featured Elite IIT Madras Credential**: Prominently highlights the Elite NPTEL certification in **Business Intelligence & Analytics** (83% consolidated score, 25/25 perfect assignment score).
-- **24+ Verified Professional Certifications**: Direct credential verification links from IIT Madras, UC San Diego, Johns Hopkins University, Google, IBM, UIUC, University of Michigan, and Wingspan / Infosys.
+- **25 Verified Professional Certifications**: Direct credential verification links from IIT Madras, UC San Diego, Johns Hopkins University, Google, IBM, UIUC, University of Michigan, Udemy, and Wingspan / Infosys.
 - **Categorized Technical Skills**: Grounded in verified coursework and projects across Programming Languages, Data Engineering & Analytics Tools, Web & Backend Development, and Databases & Core CS Concepts.
-- **Academic & Scholastic Honors**: Highlights Bennett University, Class XII, Class X, and Dean's List Recognition (2023).
+- **Academic & Scholastic Honors**: Highlights Bennett University, Class XII, Class X, and Dean's List Award (Nov 2024, for Academic Year 2023).
 - **Coding Profiles**: Direct external links to GitHub, LeetCode, and LinkedIn.
 - **Functional Contact Actions**: One-click copy email/phone buttons with visual feedback, call triggers, direct mailto link, and an interactive message composer.
 - **Seamless Dark & Light Mode**: Defaulting to a deep charcoal aesthetic with smooth high-contrast light-mode switching persisted in `localStorage`.
@@ -134,7 +134,7 @@ portfolio/
 ├── src/
 │   ├── components/
 │   │   ├── About.tsx            # Background, academic journey & stats
-│   │   ├── Certifications.tsx   # Elite IIT Madras banner + 24 verified credentials
+│   │   ├── Certifications.tsx   # Elite IIT Madras banner + 25 verified credentials
 │   │   ├── CodingProfiles.tsx   # GitHub, LeetCode, LinkedIn cards
 │   │   ├── Contact.tsx          # Email, phone, mailto composer, copy buttons
 │   │   ├── Education.tsx        # Academic timeline & Dean's List honor

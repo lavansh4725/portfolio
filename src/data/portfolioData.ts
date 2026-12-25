@@ -50,7 +50,7 @@ export const aboutContent = {
   ],
   quickStats: [
     { label: 'CGPA', value: '8.37 / 10', highlight: 'Bennett University' },
-    { label: 'Honor', value: "Dean's List", highlight: 'Academic Excellence (2023)' },
+    { label: 'Honor', value: "Dean's List", highlight: 'Awarded Nov 2024 (AY 2023)' },
     { label: 'Production Projects', value: '3 Case Studies', highlight: 'Data Warehouse, GenAI, & BI' },
     { label: 'Verified Certifications', value: '25 Credentials', highlight: 'IIT Madras Elite, UCSD, Google, JHU' },
   ],
@@ -422,11 +422,11 @@ export const educationData: EducationItem[] = [
 
 export const achievementsData: AchievementItem[] = [
   {
-    title: "Dean's List Recognition",
+    title: "Dean's List Award",
     organization: 'Bennett University',
-    year: '2023',
+    year: 'November 2024',
     description:
-      'Awarded Dean’s List academic honors for exceptional academic performance and maintaining a high CGPA in Computer Science and Engineering.',
+      'Awarded the Dean’s List Award in November 2024 for academic excellence and maintaining a high CGPA during Academic Year 2023 in Computer Science and Engineering.',
   },
 ];
 
