@@ -106,7 +106,7 @@ export const Hero: React.FC = () => {
               <span className="hidden sm:inline text-zinc-300 dark:text-zinc-700">•</span>
               <div className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />
-                <span>CGPA: 8.37/10 (Dean's List 2023)</span>
+                <span>CGPA: 8.37/10 (Dean's List — Nov 2024)</span>
               </div>
             </div>
 
