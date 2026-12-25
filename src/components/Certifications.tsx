@@ -47,6 +47,24 @@ export const Certifications: React.FC = () => {
       ? certificationsData
       : certificationsData.filter((c) => c.category === activeCategory);
 
+  // Sort most recent to oldest by verified completion date (sortDate: YYYY-MM-DD),
+  // with deterministic tie-breakers: Featured first, then title (A-Z), then platform/issuer (A-Z).
+  const sortedCerts = [...filteredCerts].sort((a, b) => {
+    const dateA = a.sortDate ?? '';
+    const dateB = b.sortDate ?? '';
+    if (dateA !== dateB) {
+      return dateB.localeCompare(dateA);
+    }
+    if (Boolean(a.isFeatured) !== Boolean(b.isFeatured)) {
+      return a.isFeatured ? -1 : 1;
+    }
+    const titleCmp = a.title.localeCompare(b.title, undefined, { sensitivity: 'base' });
+    if (titleCmp !== 0) return titleCmp;
+    const platformA = a.platform ?? a.issuer;
+    const platformB = b.platform ?? b.issuer;
+    return platformA.localeCompare(platformB, undefined, { sensitivity: 'base' });
+  });
+
   return (
     <section id="certifications" className="py-24 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -223,9 +241,9 @@ export const Certifications: React.FC = () => {
 
         {/* Certifications Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filteredCerts.map((cert, idx) => (
+          {sortedCerts.map((cert) => (
             <div
-              key={idx}
+              key={`${cert.credentialId ?? cert.title}-${cert.platform ?? cert.issuer}`}
               className={`p-6 rounded-2xl bg-white dark:bg-[#11131a] border transition-all duration-300 flex flex-col justify-between group shadow-sm hover:shadow-lg ${
                 cert.isFeatured
                   ? 'border-blue-500/50 dark:border-blue-500/40 ring-1 ring-blue-500/30'

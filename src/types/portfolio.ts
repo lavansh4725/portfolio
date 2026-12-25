@@ -80,6 +80,7 @@ export interface CertificationItem {
   issuer: string;
   platform?: string;
   issueDate?: string;
+  sortDate?: string;
   credentialId?: string;
   verifyUrl?: string;
   category: 'Algorithms & Core CS' | 'Data Science & AI' | 'Systems & Networking' | 'Project & Business';
